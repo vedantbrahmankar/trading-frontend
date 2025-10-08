@@ -1,0 +1,222 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0e0e10;
+    color: white;
+  }
+  
+  /* Navbar Styles */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f1f22;
+    padding: 1rem;
+  }
+  
+  .navbar input {
+    padding: 6px;
+    background-color: #2d2d31;
+    border: none;
+    color: white;
+  }
+  
+  .navbar button {
+    background-color: #333;
+    color: white;
+    border: none;
+    margin-left: 6px;
+    padding: 6px 10px;
+  }
+  
+  /* Table Header Styles */
+  .table-header {
+    display: grid;
+    grid-template-columns: 3fr 2fr 3fr 3fr 3fr 3fr;  /* Adjust columns for better spacing */
+    font-weight: bold;
+    padding: 10px;
+    background-color: #333;  /* Darker background to match the theme */
+    color: white;  /* Make text color white */
+    margin-bottom: 10px;
+  }
+  
+  .table-header span {
+    text-align: left; /* Align header content to the left */
+  }
+  
+  /* Table Row Styles */
+  .table-row {
+    display: grid;
+    grid-template-columns: 3fr 2fr 3fr 3fr 3fr 3fr; /* Align with header */
+    padding: 10px;
+    border-bottom: 1px solid #2d2d31;  /* Darker border color for better contrast */
+  }
+  
+  .table-row span {
+    display: flex;
+    align-items: center;
+  }
+  
+  .table-row img {
+    margin-right: 10px;
+  }
+  
+  /* Chart Container Styles */
+  .chart-container {
+    padding: 20px;
+    background-color: #1f1f22;
+  }
+  
+  /* Chatbot Button Styles */
+  .chatbot-button {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+  }
+  /* main.css */
+/* main.css */
+.chart-container canvas {
+    background-color: #1f1f22 !important;
+    border-radius: 8px;
+  }
+  
+  
+  canvas {
+    max-width: 100%;
+    height: auto;
+  }
+  .wallet-container {
+    padding: 20px;
+    background-color: #333;
+    border-radius: 8px;
+    width: 300px;
+    margin: 20px auto;
+    text-align: center;
+  }
+  
+  .wallet-container h2 {
+    color: white;
+  }
+  
+  .wallet-container input {
+    padding: 6px;
+    margin: 10px 0;
+    border: none;
+    background-color: #2d2d31;
+    color: white;
+    width: 100%;
+  }
+  
+  .wallet-container button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .wallet-container button:hover {
+    background-color: #0056b3;
+  }
+  .two-factor-container {
+    background-color: #1f1f22;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .two-factor-container input {
+    padding: 8px;
+    width: 80%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #2d2d31;
+    border: none;
+    color: white;
+  }
+  
+  .two-factor-container button {
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  /* Floating button */
+.chatbot-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 50px;
+    font-size: 14px;
+    z-index: 1000;
+  }
+  
+  /* Chatbot panel */
+  .chatbot-container {
+    position: fixed;
+    bottom: 70px;
+    right: 20px;
+    width: 300px;
+    background-color: #1f1f22;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1000;
+    color: white;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.1);
+  }
+  .chat-log {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.chat-message {
+  margin-bottom: 8px;
+}
+
+.chat-message.user {
+  text-align: right;
+  color: #007bff;
+}
+
+.chat-message.bot {
+  text-align: left;
+  color: #333;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+button {
+  padding: 8px 12px;
+}
+.chatbot-response-container {
+  max-height: 150px;        /* Fixed max height */
+  overflow-y: auto;         /* Vertical scrollbar when content exceeds */
+  padding: 8px;
+  border: 1px solid #ccc;
+ 
+  margin-top: 10px;
+  border-radius: 5px;
+  white-space: pre-wrap;    /* Keep line breaks in response */
+  font-family: monospace;   /* Optional: monospace font */
+}

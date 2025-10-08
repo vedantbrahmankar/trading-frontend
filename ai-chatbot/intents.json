@@ -1,0 +1,62 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good evening", "Howdy", "Yo", "Greetings",
+        "Hi there", "Hey bot", "What’s up", "How are you?"
+      ],
+      "responses": [
+        "Hello! How can I assist you with the crypto market today?"
+      ]
+    },
+    {
+      "tag": "wallet_query",
+      "patterns": [
+        "What is a crypto wallet?", "How do I store crypto?", "Best crypto wallets?",
+        "What is MetaMask?", "What is Trust Wallet?", "Are hardware wallets safe?",
+        "Hot wallet vs cold wallet", "Ledger vs Trezor?", "How do I secure my crypto?",
+        "Wallet for beginners", "Mobile wallets", "Wallet apps", "Create a wallet"
+      ],
+      "responses": [
+        "Crypto wallets store your private keys. For ease of use, try software wallets like MetaMask or Trust Wallet. For more security, use hardware wallets like Ledger or Trezor."
+      ]
+    },
+    {
+      "tag": "exchange_query",
+      "patterns": [
+        "Which exchange is best?", "Good exchange in India?", "Is Binance safe?",
+        "How to buy crypto in India?", "Exchange with low fees", "Where can I buy Bitcoin?",
+        "Use WazirX or CoinDCX?", "Exchange for INR", "Crypto trading platforms?",
+        "Coinbase vs Binance", "Is CoinSwitch safe?", "Compare crypto exchanges"
+      ],
+      "responses": [
+        "Top exchanges include Binance, Coinbase, WazirX, and CoinDCX. Compare fees, security, supported coins, and KYC rules before choosing."
+      ]
+    },
+    {
+      "tag": "legal_crypto",
+      "patterns": [
+        "Is crypto legal in India?", "Crypto tax rules?", "RBI and crypto",
+        "Can Indians buy crypto?", "Do I need KYC?", "Is Bitcoin allowed in India?",
+        "Crypto ban in India?", "Are exchanges legal?", "Government on crypto",
+        "Crypto regulation update", "Is trading legal?", "Any crypto restrictions?"
+      ],
+      "responses": [
+        "Yes, crypto is legal in India. But regulations require KYC and profits are taxable. Always stay updated on local government policies."
+      ]
+    },
+    {
+      "tag": "investing_guide",
+      "patterns": [
+        "How to invest in crypto?", "Beginner guide for crypto", "Start trading crypto",
+        "How to buy bitcoin?", "How do I start crypto?", "Crypto investment steps",
+        "Where to begin with crypto?", "How to start with Ethereum?", "Can I invest safely?",
+        "Crypto for beginners?", "First steps to invest?", "Learn crypto investing"
+      ],
+      "responses": [
+        "🪙 Quick Start Guide:\n1. Register on a trusted exchange (WazirX, Binance).\n2. Complete KYC.\n3. Deposit INR/USDT.\n4. Start with coins like BTC/ETH.\n5. Store in a wallet.\n6. Always do research and invest responsibly."
+      ]
+    }
+  ]
+}
